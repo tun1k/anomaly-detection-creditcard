@@ -15,28 +15,7 @@ Dataset link: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
 ## Files
 - `anomaly detection with AE.ipynb` - main exploratory notebook
-- `src/train_autoencoder.py` - reproducible training script
 - `requirements.txt` - Python dependencies
-
-## Setup
-1. Create and activate a Python environment.
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Place the dataset file named `creditcard.csv` in the project root.
-4. Run the training script:
-   ```bash
-   python src/train_autoencoder.py --epochs 20 --batch-size 256
-   ```
-
-## Quick Test
-For a faster trial run with fewer samples:
-
-```bash
-python src/train_autoencoder.py --epochs 2 --batch-size 128 --max-samples 10000
-```
 
 ## Notes
 - The dataset is intentionally not included in this repository because it is usually large and may require a separate download.
-- This project is intended for academic study, experimentation, and demonstration of anomaly detection techniques.
